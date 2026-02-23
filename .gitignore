@@ -1,0 +1,14 @@
+*.pro.user
+*.pro.user.*
+*.autosave
+build-*/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+Makefile
+moc_*
+qrc_*
+ui_*
