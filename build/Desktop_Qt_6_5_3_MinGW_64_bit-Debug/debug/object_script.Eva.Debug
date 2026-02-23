@@ -1,0 +1,14 @@
+debug/additemdialog.o
+debug/checkoutdialog.o
+debug/inputplayer.o
+debug/inputrecorder.o
+debug/main.o
+debug/mainwindow.o
+debug/storeitem.o
+debug/storetable.o
+debug/moc_additemdialog.o
+debug/moc_checkoutdialog.o
+debug/moc_inputplayer.o
+debug/moc_inputrecorder.o
+debug/moc_mainwindow.o
+debug/moc_storetable.o

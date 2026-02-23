@@ -1,0 +1,14 @@
+release/additemdialog.o
+release/checkoutdialog.o
+release/inputplayer.o
+release/inputrecorder.o
+release/main.o
+release/mainwindow.o
+release/storeitem.o
+release/storetable.o
+release/moc_additemdialog.o
+release/moc_checkoutdialog.o
+release/moc_inputplayer.o
+release/moc_inputrecorder.o
+release/moc_mainwindow.o
+release/moc_storetable.o
